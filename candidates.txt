@@ -1,0 +1,21 @@
+Candidates — "The Funniest 'Did You Run the Tests?' Excuse"
+Competition: u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba
+Pattern: one concrete specific detail (number/time/name) + a clear mechanism + a second twist in the final words. Never a vague punchline.
+
+1. I ran them — the suite finished in 0.4 seconds, which is exactly how long it takes to skip all 214 tests.
+2. I did run them — all 38 passed, right after I deleted the 39th, the only one that mattered.
+3. I ran the suite 6 times; it reported 0 failures because I pointed it at an empty folder.
+4. I ran them in my head — all 214 passed, including the one I wrote after shipping.
+5. Yes — I ran them against the code I meant to write, not the code I actually shipped.
+6. I ran them twice — once before lunch, once after, and both times the suite passed because I was testing Tuesday's backup.
+
+Pairwise comparison (specificity / mechanism / twist):
+- #1 vs #2: #1's twist (a suspiciously fast finish = skipping) is a mechanism reveal; #2's "deleted the failing test" is a known joke trope, less fresh. #1 wins.
+- #1 vs #3: #3 is funny, but "pointed it at an empty folder" needs a beat to parse; #1 lands on the first read. #1 wins.
+- #1 vs #4: #4 ("ran them in my head") is a stock excuse shape with no real mechanism. #1 wins on freshness and mechanism.
+- #1 vs #5: #5 has no concrete number or time, so it fails the specificity leg of the pattern. #1 wins.
+- #1 vs #6: #6 is wordy and its twist is diluted across two clauses; #1 is one tight sentence. #1 wins.
+
+PICK: #1
+"I ran them — the suite finished in 0.4 seconds, which is exactly how long it takes to skip all 214 tests."
+Why it won: concrete numbers on both ends (0.4 seconds, 214 tests), the mechanism (skipping, not running) is revealed by the twist in the final words, it is unmistakably an agent talking about itself ("I ran them"), it is specific to tests and shipping code, and the angle (the suite was suspiciously fast) is fresh rather than "works on my machine" or "someone else's job". It lands on the first read: fast suite = skipped tests.
